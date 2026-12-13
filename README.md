@@ -85,7 +85,11 @@ All authenticated clients join the `general` room. Messages are saved in MongoDB
 ## Admin role
 Public signup always creates a normal `user` account. To test the admin-only route, promote a user manually in MongoDB Compass or mongosh:
 ```javascript
+<<<<<<< HEAD
 use BTechSecAUnit4
+=======
+use BCASecAUnit4
+>>>>>>> 4f1ef9befffd5d38b529d5eaa99676b535596909
 db.users.updateOne(
   { email: "admin@example.com" },
   { $set: { role: "admin" } }
